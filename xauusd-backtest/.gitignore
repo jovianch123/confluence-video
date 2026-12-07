@@ -4,3 +4,5 @@ results/
 .cache/
 data/*.csv
 !data/README.md
+private/
+data/orb/
