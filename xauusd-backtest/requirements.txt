@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pydantic>=2.0
+# opsional: ambil data Yahoo Finance (GC=F)
+yfinance>=0.2
+# opsional: agent AI berbasis Claude
+anthropic>=1.0
+pytest>=7.0
